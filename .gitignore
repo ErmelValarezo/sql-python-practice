@@ -1,0 +1,16 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local database dumps
+.env
+*.env
+*.sql.bak
+dumps/
+
+# OS and editor artifacts
+Thumbs.db
+.DS_Store
+.vscode/
